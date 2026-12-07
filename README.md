@@ -1,7 +1,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:0B2A4A&height=140&section=header&text=Windows%20Server%20Labs&fontSize=38&fontColor=ffffff&fontAlignY=42" width="100%" alt="Windows Server Labs" />
 
-Hands-on Windows Server administration labs from my **Computer Systems Technology – Networking** program at Centennial College, completed in virtualized lab environments.
+Hands-on Windows Server administration labs from my **Computer Systems Technology – Networking** program at Centennial College, completed in virtualized environments using VMware Workstation.
 
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0B2A4A?style=for-the-badge)
@@ -14,28 +14,30 @@ Hands-on Windows Server administration labs from my **Computer Systems Technolog
 
 | # | Lab | Environment | Topics |
 |---|-----|-------------|--------|
-| 01 | Active Directory & Domain Services *(documentation in progress)* | Windows Server, Windows client | AD DS, DNS, domain configuration, organizational units, users and groups, Group Policy |
+| 01 | [Active Directory Infrastructure](./01-active-directory-infrastructure) | Windows Server 2019, Windows 10, VMware | AD DS, DNS, DHCP, domain joining, OUs, Group Policy, file sharing, IIS |
 
-New labs are added here once they're finished and verified.
+New labs are added here once they're documented and verified.
 
 ---
 
 ## 🧾 Lab Documentation
 
-Each project documents practical Windows Server administration concepts explored through coursework and hands-on laboratory exercises.
+Each project documents practical Windows Server administration concepts explored through coursework and independent laboratory exercises.
 
 Depending on the lab, documentation includes:
 
 - Virtual machine environment and network configuration
-- Server role installation and configuration
+- Server role installation and administration
+- Active Directory user, group, and computer management
+- Group Policy and access control configuration
 - PowerShell commands and administrative procedures
-- Verification of domain services, connectivity, and authentication
-- Screenshots from the Windows Server lab environment
+- Verification of network services and client connectivity
+- Screenshots from the actual lab environment
 - Troubleshooting observations and lessons learned
 
-The focus is on understanding Windows Server infrastructure, configuring administrative services, validating deployments, and developing practical troubleshooting skills.
+The focus is on understanding Windows Server infrastructure, configuring and managing domain services, validating deployments, and developing practical troubleshooting skills.
 
-All projects are based on completed coursework, with verification evidence provided where available.
+All projects are based on hands-on coursework or independently rebuilt lab environments, with verification evidence provided where available.
 
 ---
 
