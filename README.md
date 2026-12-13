@@ -1,4 +1,3 @@
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:0B2A4A&height=140&section=header&text=Windows%20Server%20Labs&fontSize=38&fontColor=ffffff&fontAlignY=42" width="100%" alt="Windows Server Labs" />
 
 Hands-on Windows Server administration labs from my **Computer Systems Technology – Networking** program at Centennial College, completed in virtualized environments using VMware Workstation.
@@ -14,9 +13,9 @@ Hands-on Windows Server administration labs from my **Computer Systems Technolog
 
 | # | Lab | Environment | Topics |
 |---|-----|-------------|--------|
-| 01 | [Active Directory Infrastructure](./01-active-directory-infrastructure) | Windows Server 2019, Windows 10, VMware | AD DS, DNS, DHCP, domain joining, OUs, Group Policy, file sharing, IIS |
+| 01 | [Active Directory Infrastructure](./01-active-directory-infrastructure) | Windows Server 2019, Windows 10, VMware | AD DS, DNS, DHCP, OUs, Group Policy, SMB/NTFS permissions, IIS, RDP, WSUS configuration |
 
-New labs are added here once they're documented and verified.
+New labs are added here once they're finished and verified.
 
 ---
 
@@ -29,15 +28,16 @@ Depending on the lab, documentation includes:
 - Virtual machine environment and network configuration
 - Server role installation and administration
 - Active Directory user, group, and computer management
-- Group Policy and access control configuration
+- Group Policy configuration and client-side verification
+- Network services, file sharing, and access permissions
+- Remote administration and infrastructure troubleshooting
 - PowerShell commands and administrative procedures
-- Verification of network services and client connectivity
-- Screenshots from the actual lab environment
+- Screenshots and verification results from the actual lab environment
 - Troubleshooting observations and lessons learned
 
 The focus is on understanding Windows Server infrastructure, configuring and managing domain services, validating deployments, and developing practical troubleshooting skills.
 
-All projects are based on hands-on coursework or independently rebuilt lab environments, with verification evidence provided where available.
+All projects are based on completed coursework or independently rebuilt lab environments, with verification evidence provided where available.
 
 ---
 
